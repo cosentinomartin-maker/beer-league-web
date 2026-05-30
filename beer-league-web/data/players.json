@@ -1,0 +1,899 @@
+[
+  {
+    "id": 1,
+    "name": "Maitena Zayas",
+    "teamId": 1,
+    "number": 36,
+    "photo": "assets/images/players/beerizar_maite.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 2,
+    "name": "Gonzalo Alarcon",
+    "teamId": 1,
+    "number": 63,
+    "photo": "assets/images/players/beerizar_gonza.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 3,
+    "name": "Victoria Seru Campos",
+    "teamId": 1,
+    "number": 90,
+    "photo": "assets/images/players/beerizar_vicky.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 4,
+    "name": "Ofelia Diaz",
+    "teamId": 1,
+    "number": 81,
+    "photo": "assets/images/players/beerizar_ofe.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 5,
+    "name": "Reyner Longart",
+    "teamId": 1,
+    "number": 45,
+    "photo": "assets/images/players/beerizar_reyner.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 6,
+    "name": "Juan Atristain",
+    "teamId": 1,
+    "number": 18,
+    "photo": "assets/images/players/beerizar_juan.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 7,
+    "name": "Martín Cosentino",
+    "teamId": 1,
+    "number": 54,
+    "photo": "assets/images/players/beerizar_tincho_cosentino.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 8,
+    "name": "Martín Lopez Mieres",
+    "teamId": 1,
+    "number": 27,
+    "photo": "assets/images/players/beerizar_tincho_lopez.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 9,
+    "name": "Niclas Piccone",
+    "teamId": 1,
+    "number": 72,
+    "photo": "assets/images/players/beerizar_nico.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 10,
+    "name": "Ramiro Beltrami",
+    "teamId": 1,
+    "number": 9,
+    "photo": "assets/images/players/beerizar_rama.png",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 11,
+    "name": "Joaquin Bernales",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 12,
+    "name": "Nadine Guete",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 13,
+    "name": "Aguado Aguado",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 14,
+    "name": "Guillermina Gowland",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 15,
+    "name": "Osvaldo Molinolo",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 16,
+    "name": "Santi Molinolo",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 17,
+    "name": "Agustin Quiroga",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 18,
+    "name": "Leandro \"Chori\" Avila",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 19,
+    "name": "Pedro / Tincho Baeza",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 20,
+    "name": "Federico \"colo\" Leuenberger",
+    "teamId": 6,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 21,
+    "name": "Eugenia Amaolo Lanata",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 22,
+    "name": "Ariadna Avila",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 23,
+    "name": "Ailin Aquino",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 24,
+    "name": "Cristian Legal",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 25,
+    "name": "Emir Romero",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 26,
+    "name": "Marcelo Vaca",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 27,
+    "name": "Lucas Sobral",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 28,
+    "name": "Ian Tabarez",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 29,
+    "name": "Ezequiel Galar",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 30,
+    "name": "Facundo Lapertosa",
+    "teamId": 4,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 31,
+    "name": "Francisco Zunino",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 32,
+    "name": "Ariel Cicka",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 33,
+    "name": "Carolina Sigel",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 35,
+    "name": "Santiago Zayas",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 36,
+    "name": "Agustín Ceravolo",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 37,
+    "name": "Esteban Brito",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 38,
+    "name": "Matias \"Corcho\" Jofre",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 39,
+    "name": "Fito Sueldo",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 40,
+    "name": "Luciano Velazquez",
+    "teamId": 2,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 41,
+    "name": "Gustavo Valdez",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 42,
+    "name": "Guillermo Echague",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 43,
+    "name": "Anita Carbone",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 44,
+    "name": "Flor Contignola",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 45,
+    "name": "Luciano \"puma\" Rodriguez",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 46,
+    "name": "Juan Vittori",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 47,
+    "name": "Valen Encimas Camacho",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 48,
+    "name": "Francisco Carrion",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 49,
+    "name": "Matt Ruggirello",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 50,
+    "name": "Alejo Piccolini",
+    "teamId": 7,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 51,
+    "name": "Nicolas Badaracco",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 52,
+    "name": "Facundo Ureta",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 53,
+    "name": "Victoria Mosqueira",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 54,
+    "name": "Yesicca Flecha",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 55,
+    "name": "Maxi Ercole",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 56,
+    "name": "Matias Zayas",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 57,
+    "name": "Lauti Muñoz",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 58,
+    "name": "Francisco Magnelli",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 59,
+    "name": "Cata Bianciotto",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 60,
+    "name": "Martin Firmapaz",
+    "teamId": 5,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 61,
+    "name": "Marcelo Zayas",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 62,
+    "name": "Omar Coria",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 63,
+    "name": "Virginia Dumais",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 64,
+    "name": "Christina Nardi",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 65,
+    "name": "Guillamet, Cecilia",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 66,
+    "name": "Jose Tibaudin",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 67,
+    "name": "Nico Veron",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 68,
+    "name": "Ivan Brallard",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 69,
+    "name": "Francisco Val",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  },
+  {
+    "id": 70,
+    "name": "Leandro \"Turco\" Zahr",
+    "teamId": 3,
+    "number": null,
+    "photo": "",
+    "stats": {
+      "gamesPlayed": 0,
+      "goals": 0,
+      "assists": 0,
+      "mvp": 0
+    }
+  }
+]

@@ -1,0 +1,1038 @@
+// ============================================================
+// BASE DE DATOS
+// ============================================================
+ 
+const DB = {
+  teams: {
+    beer: [
+      { name: "Beerros Azulvestrados",    color: "#1a4fa3", seed: 1 },
+      { name: "Green Seven",              color: "#e8a820", seed: 2 },
+      { name: "Hantachoppers",            color: "#cc6600", seed: 3 },
+      { name: "Frozen Sucucho",           color: "#2a7a3a", seed: 4 },
+      { name: "Almirante Beerizar",       color: "#8833cc", seed: 5 },
+      { name: "Castores",                 color: "#cc3333", seed: 6 },
+    ],
+    wbeer: [
+      { name: "Zhockey Mujeres",          color: "#cc3333", seed: 1 },
+      { name: "Birra del Fuego Mujeres",  color: "#e8a820", seed: 2 },
+      { name: "Sucucho Mujeres",          color: "#2a7a3a", seed: 3 },
+      { name: "Tipo Nine Mujeres",        color: "#8833cc", seed: 4 },
+    ],
+    milk:  [],
+    stars: [
+      { name: "Oeste", color: "#1a4fa3", seed: 1 },
+      { name: "Este",  color: "#cc3333", seed: 2 },
+    ],
+  },
+ 
+  standings: {
+    beer: [
+      { name: "Beerros Azulvestrados",   pj: 4, g: 4, e: 0, p: 0, gf: 10, gc: 6 },
+      { name: "Green Seven",             pj: 4, g: 3, e: 1, p: 0, gf:  8, gc: 4 },
+      { name: "Hantachoppers",           pj: 4, g: 3, e: 1, p: 0, gf:  6, gc: 4 },
+      { name: "Frozen Sucucho",          pj: 4, g: 2, e: 0, p: 2, gf:  4, gc: 7 },
+      { name: "Almirante Beerizar",      pj: 4, g: 1, e: 0, p: 3, gf:  7, gc: 5 },
+      { name: "Castores",                pj: 4, g: 0, e: 0, p: 4, gf:  4, gc: 12 },
+    ],
+    wbeer: [
+      { name: "Zhockey Mujeres",         pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 },
+      { name: "Birra del Fuego Mujeres", pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 },
+      { name: "Sucucho Mujeres",         pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 },
+      { name: "Tipo Nine Mujeres",       pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 },
+    ],
+    milk:  [],
+    stars: [
+      { name: "Oeste", pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 },
+      { name: "Este",  pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 },
+    ],
+  },
+ 
+  players: {
+    beer: [
+      { name: "Matt Ruggirello",    team: "Short Shift Soft Sticks", pj: 4, g: 4, a: 2, pm: 5, pim: 0, ppg: 0, shg: 0 },
+      { name: "Jugador de la Fecha", team: "Short Shift Soft Sticks", pj: 4, g: 1, a: 2, pm: 3, pim: 0, ppg: 0, shg: 0 },
+    ],
+    wbeer: [],
+    milk:  [],
+    stars: [],
+  },
+ 
+  goalies: { beer: [], wbeer: [], milk: [], stars: [] },
+ 
+  fixture: {
+    beer: [
+      { fecha: "Fecha 1", home: "Rock Choppers",           away: "Short Shift Soft Sticks", sh: 5, sa: 3, date: "23 May · 22:30", played: true  },
+      { fecha: "Fecha 2", home: "Short Shift Soft Sticks", away: "Birra del Fuego",          sh: 0, sa: 0, date: "30 May · 21:30", played: false },
+      { fecha: "Fecha 2", home: "Zhockey",                 away: "Sucucho",                  sh: 0, sa: 0, date: "30 May · 21:30", played: false },
+      { fecha: "Fecha 2", home: "Short Shift Soft Sticks", away: "Tipo Nine",                sh: 0, sa: 0, date: "30 May · 23:30", played: false },
+      { fecha: "Fecha 2", home: "Zhockey",                 away: "Rock Choppers",            sh: 0, sa: 0, date: "30 May · 23:30", played: false },
+      { fecha: "Fecha 3", home: "Short Shift Soft Sticks", away: "Sucucho",                  sh: 0, sa: 0, date: "06 Jun · 21:30", played: false },
+      { fecha: "Fecha 3", home: "Zhockey",                 away: "Birra del Fuego",          sh: 0, sa: 0, date: "06 Jun · 21:30", played: false },
+      { fecha: "Fecha 3", home: "Short Shift Soft Sticks", away: "Rock Choppers",            sh: 0, sa: 0, date: "06 Jun · 22:30", played: false },
+      { fecha: "Fecha 3", home: "Zhockey",                 away: "Tipo Nine",                sh: 0, sa: 0, date: "06 Jun · 22:30", played: false },
+      { fecha: "Fecha 4", home: "Birra del Fuego",         away: "Sucucho",                  sh: 0, sa: 0, date: "27 Jun · 21:30", played: false },
+      { fecha: "Fecha 4", home: "Tipo Nine",               away: "Rock Choppers",            sh: 0, sa: 0, date: "27 Jun · 21:30", played: false },
+      { fecha: "Fecha 5", home: "Birra del Fuego",         away: "Rock Choppers",            sh: 0, sa: 0, date: "04 Jul · 21:30", played: false },
+      { fecha: "Fecha 5", home: "Sucucho",                 away: "Tipo Nine",                sh: 0, sa: 0, date: "04 Jul · 22:30", played: false },
+      { fecha: "Fecha 6", home: "Rock Choppers",           away: "Zhockey",                  sh: 0, sa: 0, date: "11 Jul · 21:30", played: false },
+      { fecha: "Fecha 6", home: "Tipo Nine",               away: "Birra del Fuego",          sh: 0, sa: 0, date: "11 Jul · 22:30", played: false },
+    ],
+    wbeer: [
+      { fecha: "Fecha 1", home: "Zhockey Mujeres",        away: "Birra del Fuego Mujeres", sh: 0, sa: 0, date: "23 May · 22:30", played: false },
+      { fecha: "Fecha 1", home: "Sucucho Mujeres",        away: "Tipo Nine Mujeres",       sh: 0, sa: 0, date: "23 May · 22:30", played: false },
+      { fecha: "Fecha 3", home: "Zhockey Mujeres",        away: "Sucucho Mujeres",         sh: 0, sa: 0, date: "06 Jun · 22:30", played: false },
+      { fecha: "Fecha 3", home: "Tipo Nine Mujeres",      away: "Birra del Fuego Mujeres", sh: 0, sa: 0, date: "06 Jun · 22:30", played: false },
+      { fecha: "Fecha 5", home: "Zhockey Mujeres",        away: "Tipo Nine Mujeres",       sh: 0, sa: 0, date: "04 Jul · 22:30", played: false },
+      { fecha: "Fecha 5", home: "Sucucho Mujeres",        away: "Birra del Fuego Mujeres", sh: 0, sa: 0, date: "04 Jul · 22:30", played: false },
+    ],
+    milk:  [],
+    stars: [
+      { fecha: "All-Stars", home: "Juego de Estrellas", away: "Partido 1", sh: 0, sa: 0, date: "18 Jul · 20:30", played: false },
+      { fecha: "All-Stars", home: "Juego de Estrellas", away: "Partido 2", sh: 0, sa: 0, date: "18 Jul · 21:30", played: false },
+      { fecha: "All-Stars", home: "Juego de Estrellas", away: "Partido 3", sh: 0, sa: 0, date: "18 Jul · 22:30", played: false },
+    ],
+  },
+ 
+  playoffs: {
+    beer: {
+      qf: [
+        { t1: "Short Shift Soft Sticks", t1s: 0, t2: "Zhockey",    t2s: 0 },
+        { t1: "Birra del Fuego",         t1s: 0, t2: "Tipo Nine",  t2s: 0 },
+        { t1: "Rock Choppers",           t1s: 0, t2: "Sucucho",    t2s: 0 },
+      ],
+      sf: [
+        { t1: "", t1s: 0, t2: "", t2s: 0 },
+        { t1: "", t1s: 0, t2: "", t2s: 0 },
+      ],
+      f: [{ t1: "", t1s: 0, t2: "", t2s: 0 }],
+    },
+    wbeer: {
+      qf: [
+        { t1: "Zhockey Mujeres",        t1s: 0, t2: "Tipo Nine Mujeres",      t2s: 0 },
+        { t1: "Birra del Fuego Mujeres", t1s: 0, t2: "Sucucho Mujeres",       t2s: 0 },
+      ],
+      sf: [],
+      f:  [{ t1: "", t1s: 0, t2: "", t2s: 0 }],
+    },
+    milk:  { qf: [], sf: [], f: [] },
+    stars: {
+      qf: [],
+      sf: [],
+      f:  [{ t1: "Oeste", t1s: 0, t2: "Este", t2s: 0 }],
+    },
+  },
+ 
+  photos: [
+    { url: "", desc: "Partido inaugural",       filled: false },
+    { url: "", desc: "Gol del partido",         filled: false },
+    { url: "", desc: "Rock Choppers vs Short Shift", filled: false },
+    { url: "", desc: "Post-partido",            filled: false },
+    { url: "", desc: "Ushuaia nevado",          filled: false },
+    { url: "", desc: "Equipo completo",         filled: false },
+  ],
+ 
+  sponsors: [
+    { name: "Birra del Fuego", tipo: "Sponsor principal", icon: "🍺" },
+    { name: "Zhockey",         tipo: "Sponsor oficial",   icon: "🏒" },
+    { name: "Yamana Bar & Patin", tipo: "Venue oficial",  icon: "⛸️" },
+    { name: "Deportes Sur",    tipo: "Equipamiento",      icon: "⚙️" },
+  ],
+};
+ 
+ 
+// ============================================================
+// ESTADO GLOBAL
+// ============================================================
+ 
+let curLeague  = "beer";
+let curPlayoff = "beer";
+let curTab     = "standings";
+let fixtureData = [];
+ 
+ 
+// ============================================================
+// UTILIDADES
+// ============================================================
+ 
+const tc = (league, name) => {
+  const t = (DB.teams[league] || []).find(x => x.name === name);
+  return t ? t.color : "#888";
+};
+ 
+const pts = t => t.g * 3 + t.e;
+ 
+function toast(id) {
+  const el = document.getElementById(id);
+  el.style.display = "block";
+  setTimeout(() => el.style.display = "none", 2600);
+}
+ 
+ 
+// ============================================================
+// RENDER — STANDINGS
+// ============================================================
+ 
+function renderStandings() {
+  const rows = [...DB.standings[curLeague]].sort(
+    (a, b) => pts(b) - pts(a) || (b.gf - b.gc) - (a.gf - a.gc)
+  );
+  const body = document.getElementById("standings-body");
+ 
+  if (!rows.length) {
+    body.innerHTML = '<tr><td colspan="10" style="text-align:center;padding:2rem;color:var(--muted)">Sin datos aún</td></tr>';
+    return;
+  }
+ 
+  body.innerHTML = rows.map((t, i) => `
+    <tr>
+      <td><span class="rk ${i < 2 ? "top" : ""}">${i + 1}</span></td>
+      <td><span class="tdot" style="background:${tc(curLeague, t.name)}"></span>${t.name}</td>
+      <td class="r">${t.pj}</td>
+      <td class="r">${t.g}</td>
+      <td class="r">${t.e}</td>
+      <td class="r">${t.p}</td>
+      <td class="r">${t.gf}</td>
+      <td class="r">${t.gc}</td>
+      <td class="r" style="color:${t.gf - t.gc >= 0 ? "#4caf70" : "#e05050"}">
+        ${t.gf - t.gc > 0 ? "+" : ""}${t.gf - t.gc}
+      </td>
+      <td class="r"><span class="pts-val">${pts(t)}</span></td>
+    </tr>
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — TOP SCORERS
+// ============================================================
+ 
+function renderTopScorers() {
+  const rows = [...DB.players[curLeague]].sort((a, b) => b.g - a.g);
+  const list = document.getElementById("topscorers-list");
+ 
+  if (!rows.length) {
+    list.innerHTML = '<div style="color:var(--muted);padding:1.5rem;text-align:center;font-family:Barlow Condensed,sans-serif">Sin datos aún</div>';
+    return;
+  }
+ 
+  list.innerHTML = rows.map((p, i) => `
+    <div class="scorer-row ${i === 0 ? "first" : ""}">
+      <div class="scorer-rank ${i === 0 ? "gold" : ""}">${i + 1}</div>
+      <div class="scorer-info">
+        <div class="scorer-name">${p.name}</div>
+        <div class="scorer-team">
+          <span class="tdot" style="background:${tc(curLeague, p.team)}"></span>${p.team}
+        </div>
+      </div>
+      <div style="text-align:right">
+        <div class="scorer-goals">${p.g}</div>
+        <div class="scorer-goals-lbl">goles</div>
+      </div>
+    </div>
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — PLAYERS
+// ============================================================
+ 
+function renderPlayers() {
+  const rows = [...DB.players[curLeague]].sort((a, b) => (b.g + b.a) - (a.g + a.a));
+  const body = document.getElementById("players-body");
+ 
+  if (!rows.length) {
+    body.innerHTML = '<tr><td colspan="11" style="text-align:center;padding:2rem;color:var(--muted)">Sin datos aún</td></tr>';
+    return;
+  }
+ 
+  body.innerHTML = rows.map((p, i) => `
+    <tr>
+      <td><span class="rk ${i < 3 ? "top" : ""}">${i + 1}</span></td>
+      <td style="font-weight:600">${p.name}</td>
+      <td><span class="tdot" style="background:${tc(curLeague, p.team)}"></span>${p.team}</td>
+      <td class="r">${p.pj}</td>
+      <td class="r">${p.g}</td>
+      <td class="r">${p.a}</td>
+      <td class="r"><span class="pts-val">${p.g + p.a}</span></td>
+      <td class="r ${p.pm >= 0 ? "pm-p" : "pm-n"}">${p.pm > 0 ? "+" : ""}${p.pm}</td>
+      <td class="r">${p.pim}</td>
+      <td class="r">${p.ppg}</td>
+      <td class="r">${p.shg}</td>
+    </tr>
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — GOALIES
+// ============================================================
+ 
+function renderGoalies() {
+  const rows = DB.goalies[curLeague];
+  const body = document.getElementById("goalies-body");
+ 
+  if (!rows.length) {
+    body.innerHTML = '<tr><td colspan="11" style="text-align:center;padding:2rem;color:var(--muted)">Sin datos aún</td></tr>';
+    return;
+  }
+ 
+  body.innerHTML = rows.map(g => {
+    const svp = g.sa > 0 ? ((1 - g.ga / g.sa) * 100).toFixed(1) + "%" : "—";
+    const gaa = g.min > 0
+      ? (g.ga / (g.min / 60)).toFixed(2)
+      : g.pj > 0 ? (g.ga / g.pj).toFixed(2) : "—";
+ 
+    return `
+      <tr>
+        <td style="font-weight:600">${g.name}</td>
+        <td><span class="tdot" style="background:${tc(curLeague, g.team)}"></span>${g.team}</td>
+        <td class="r">${g.pj}</td>
+        <td class="r">${g.w}</td>
+        <td class="r">${g.l}</td>
+        <td class="r">${g.otl}</td>
+        <td class="r">${g.ga}</td>
+        <td class="r">${g.sa}</td>
+        <td class="r" style="font-weight:600">${svp}</td>
+        <td class="r">${gaa}</td>
+        <td class="r">${g.so}</td>
+      </tr>
+    `;
+  }).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — FIXTURE
+// ============================================================
+ 
+function renderFixture() {
+  const matches = DB.fixture[curLeague];
+  const list = document.getElementById("fixture-list");
+ 
+  if (!matches.length) {
+    list.innerHTML = '<div style="color:var(--muted);padding:2rem;text-align:center;font-family:Barlow Condensed,sans-serif;letter-spacing:.1em">Sin partidos programados</div>';
+    return;
+  }
+ 
+  const groups = {};
+  matches.forEach(m => {
+    if (!groups[m.fecha]) groups[m.fecha] = [];
+    groups[m.fecha].push(m);
+  });
+ 
+  list.innerHTML = Object.keys(groups).map(f => `
+    <div class="fecha-group-label">${f}</div>
+    ${groups[f].map(m => `
+      <div class="match-row ${m.played ? "played" : ""}">
+        <div class="mteam home">
+          <span class="tdot" style="background:${tc(curLeague, m.home)}"></span>${m.home}
+        </div>
+        <div>
+          <div class="mscore">${m.played ? m.sh + " – " + m.sa : "vs"}</div>
+          <div class="mdate">${m.date}</div>
+          <div style="text-align:center">
+            <span class="mbadge ${m.played ? "played" : "next"}">${m.played ? "Jugado" : "Próximo"}</span>
+          </div>
+        </div>
+        <div class="mteam">
+          ${m.away}<span class="tdot" style="background:${tc(curLeague, m.away)};margin-left:5px;"></span>
+        </div>
+      </div>
+    `).join("")}
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — BRACKET
+// ============================================================
+ 
+function renderBracket() {
+  const po = DB.playoffs[curPlayoff];
+  const container = document.getElementById("bracket-container");
+ 
+  const rl = { qf: "Cuartos de final", sf: "Semifinal", f: "Final" };
+  const rounds = po.qf && po.qf.length
+    ? ["qf", "sf", "f"]
+    : po.sf && po.sf.length
+      ? ["sf", "f"]
+      : ["f"];
+ 
+  let champion = "";
+  if (po.f[0]) {
+    const fm = po.f[0];
+    if (fm.t1s >= 4) champion = fm.t1;
+    else if (fm.t2s >= 4) champion = fm.t2;
+  }
+ 
+  const bmHTML = m => {
+    if (!m || (!m.t1 && !m.t2)) return `
+      <div class="bm">
+        <div class="bm-row"><span class="bm-team tbd">Por definir</span></div>
+        <div class="bm-row"><span class="bm-team tbd">Por definir</span></div>
+      </div>`;
+ 
+    const w1 = m.t1s > m.t2s && (m.t1s >= 4 || m.t2s >= 4);
+    const w2 = m.t2s > m.t1s && (m.t1s >= 4 || m.t2s >= 4);
+ 
+    return `
+      <div class="bm">
+        <div class="bm-row ${w1 ? "winner" : ""}">
+          <span class="tdot" style="background:${tc(curPlayoff, m.t1)}"></span>
+          <span class="bm-team ${!m.t1 ? "tbd" : ""}">${m.t1 || "TBD"}</span>
+          <span class="bm-sc ${w1 ? "w" : ""}">${m.t1 || m.t1s ? m.t1s : ""}</span>
+        </div>
+        <div class="bm-row ${w2 ? "winner" : ""}">
+          <span class="tdot" style="background:${tc(curPlayoff, m.t2)}"></span>
+          <span class="bm-team ${!m.t2 ? "tbd" : ""}">${m.t2 || "TBD"}</span>
+          <span class="bm-sc ${w2 ? "w" : ""}">${m.t2 || m.t2s ? m.t2s : ""}</span>
+        </div>
+      </div>`;
+  };
+ 
+  let html = "";
+  rounds.forEach(r => {
+    const ms = po[r] || [];
+    html += `
+      <div class="bracket-col">
+        <div class="br-label">${rl[r]}</div>
+        ${ms.map(m => bmHTML(m)).join("")}
+      </div>`;
+ 
+    if (r !== "f") {
+      html += `
+        <div style="display:flex;flex-direction:column;justify-content:space-around;width:16px;padding-top:2.4rem;">
+          ${ms.map(() => `<div style="flex:1;border-top:1px solid rgba(120,180,210,.18);border-right:1px solid rgba(120,180,210,.18);border-bottom:1px solid rgba(120,180,210,.18);"></div>`).join("")}
+        </div>`;
+    }
+  });
+ 
+  html += `
+    <div class="bracket-col" style="max-width:148px;">
+      <div class="br-label">Campeón</div>
+      <div class="champion-box">
+        <div class="ch-lbl">🏆 Campeón</div>
+        ${champion
+          ? `<div class="ch-trophy">🥇</div><div class="ch-name">${champion}</div>`
+          : `<div class="ch-trophy" style="opacity:.3">🏆</div><div class="ch-tbd">Por definir</div>`
+        }
+      </div>
+    </div>`;
+ 
+  container.innerHTML = html;
+}
+ 
+ 
+// ============================================================
+// RENDER — GALLERY
+// ============================================================
+ 
+function renderGallery() {
+  const grid = document.getElementById("gallery-grid");
+  grid.innerHTML = DB.photos.map((p, i) => `
+    <div class="g-slot ${!p.url ? "empty" : ""} ${i === 0 ? "tall" : ""} ${i === 2 ? "wide" : ""}">
+      ${p.url
+        ? `<img src="${p.url}" alt="${p.desc}"
+             onerror="this.parentElement.classList.add('empty');this.parentElement.innerHTML='<span style=\\"font-size:1.5rem;opacity:.3\\">📷</span><span>${p.desc}</span>'"/>`
+        : `<span style="font-size:1.4rem;opacity:.3">📷</span><span>${p.desc || "Agregar foto"}</span>`
+      }
+    </div>
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — SPONSORS
+// ============================================================
+ 
+function renderSponsors() {
+  const grid = document.getElementById("sponsors-grid");
+  grid.innerHTML = DB.sponsors.map(s => `
+    <div class="sp-card">
+      <div class="sp-icon">${s.icon || "⭐"}</div>
+      <div class="sp-name">${s.name}</div>
+      <div class="sp-type">${s.tipo}</div>
+    </div>
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// RENDER — TEAMS LIST (admin)
+// ============================================================
+ 
+function renderTeamsList() {
+  const liga = document.getElementById("eq-liga").value;
+  const list = document.getElementById("teams-list");
+ 
+  list.innerHTML = (DB.teams[liga] || []).map(t => `
+    <div style="display:flex;align-items:center;gap:.5rem;padding:.35rem .65rem;background:var(--panel);border:1px solid var(--border);">
+      <span style="display:inline-block;width:9px;height:9px;border-radius:50%;background:${t.color}"></span>
+      <span style="font-family:Barlow Condensed,sans-serif;font-size:.82rem;flex:1;">${t.name}</span>
+      <span style="font-size:.68rem;color:var(--muted);">#${t.seed}</span>
+    </div>
+  `).join("");
+}
+ 
+ 
+// ============================================================
+// SWITCH — LIGA / TAB / PLAYOFF
+// ============================================================
+ 
+function switchLeague(league, btn) {
+  curLeague = league;
+  document.querySelectorAll("#league-sw .cs-btn").forEach(b => b.className = "cs-btn");
+  btn.className = "cs-btn active-" + league;
+  renderAll();
+}
+ 
+function switchTab(tab, btn) {
+  curTab = tab;
+  ["teams", "standings", "topscorers", "players", "goalies", "fixture"].forEach(t => {
+    document.getElementById("tab-" + t).classList.toggle("hide", t !== tab);
+  });
+  document.querySelectorAll(".inner-tabs .it-btn").forEach(b => b.classList.remove("active"));
+  btn.classList.add("active");
+}
+ 
+function switchPlayoff(league, btn) {
+  curPlayoff = league;
+  document.querySelectorAll("#playoff-sw .cs-btn").forEach(b => b.className = "cs-btn");
+  btn.className = "cs-btn active-" + league;
+  renderBracket();
+}
+ 
+function jumpLeague(league) {
+  document.getElementById("ligas").scrollIntoView({ behavior: "smooth" });
+  setTimeout(() => {
+    const btn = document.querySelectorAll("#league-sw .cs-btn")[["beer", "wbeer", "milk", "stars"].indexOf(league)];
+    if (btn) switchLeague(league, btn);
+  }, 400);
+}
+ 
+ 
+// ============================================================
+// ADMIN — GUARDAR RESULTADO
+// ============================================================
+ 
+function saveResult() {
+  const liga   = document.getElementById("r-liga").value;
+  const local  = document.getElementById("r-local").value;
+  const visita = document.getElementById("r-visita").value;
+  const gl     = parseInt(document.getElementById("r-gl").value) || 0;
+  const gv     = parseInt(document.getElementById("r-gv").value) || 0;
+  const fecha  = document.getElementById("r-fecha").value || "—";
+ 
+  if (local === visita) { alert("Los equipos no pueden ser el mismo."); return; }
+ 
+  DB.fixture[liga].push({ fecha: "Nueva fecha", home: local, away: visita, sh: gl, sa: gv, date: fecha, played: true });
+ 
+  const st = DB.standings[liga];
+  let tL = st.find(t => t.name === local);
+  let tV = st.find(t => t.name === visita);
+ 
+  if (!tL) { tL = { name: local,  pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 }; st.push(tL); }
+  if (!tV) { tV = { name: visita, pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 }; st.push(tV); }
+ 
+  tL.pj++; tL.gf += gl; tL.gc += gv;
+  tV.pj++; tV.gf += gv; tV.gc += gl;
+ 
+  if      (gl > gv) { tL.g++; tV.p++; }
+  else if (gl === gv) { tL.e++; tV.e++; }
+  else              { tL.p++; tV.g++; }
+ 
+  if (curLeague === liga) renderAll();
+  const fixture =
+
+JSON.parse(
+localStorage.getItem(
+"fixture"
+))
+
+|| [];
+
+
+/* buscar partido */
+
+const partido =
+
+fixture.find(
+
+m =>
+
+m.home === local &&
+
+m.away === visita &&
+
+m.date === fecha
+
+);
+
+
+
+if(partido){
+
+partido.homeGoals = gl;
+
+partido.awayGoals = gv;
+
+partido.status = "FINAL";
+
+
+
+localStorage.setItem(
+
+"fixture",
+
+JSON.stringify(
+fixture
+)
+
+);
+
+
+loadFixture();
+
+}
+  toast("toast-result");
+}
+ 
+function clearResult() {
+  document.getElementById("r-gl").value    = 0;
+  document.getElementById("r-gv").value    = 0;
+  document.getElementById("r-notas").value = "";
+}
+ 
+ 
+// ============================================================
+// ADMIN — GUARDAR JUGADOR
+// ============================================================
+ 
+function savePlayer() {
+  const liga   = document.getElementById("j-liga").value;
+  const nombre = document.getElementById("j-nombre").value || "Jugador";
+  const equipo = document.getElementById("j-equipo").value;
+ 
+  const p = {
+    name: nombre, team: equipo, pj: 1,
+    g:   parseInt(document.getElementById("j-g").value)   || 0,
+    a:   parseInt(document.getElementById("j-a").value)   || 0,
+    pm:  parseInt(document.getElementById("j-pm").value)  || 0,
+    pim: parseInt(document.getElementById("j-pim").value) || 0,
+    ppg: parseInt(document.getElementById("j-ppg").value) || 0,
+    shg: parseInt(document.getElementById("j-shg").value) || 0,
+  };
+ 
+  const ex = DB.players[liga].find(x => x.name === nombre && x.team === equipo);
+  if (ex) {
+    ex.pj++; ex.g += p.g; ex.a += p.a; ex.pm += p.pm;
+    ex.pim += p.pim; ex.ppg += p.ppg; ex.shg += p.shg;
+  } else {
+    DB.players[liga].push(p);
+  }
+ 
+  if (curLeague === liga) { renderPlayers(); renderTopScorers(); }
+  toast("toast-player");
+}
+ 
+ 
+// ============================================================
+// ADMIN — GUARDAR PORTERO
+// ============================================================
+ 
+function saveGoalie() {
+  const liga   = document.getElementById("g-liga").value;
+  const nombre = document.getElementById("g-nombre").value || "Portero";
+  const equipo = document.getElementById("g-equipo").value;
+ 
+  const g = {
+    name: nombre, team: equipo, pj: 1,
+    w:   parseInt(document.getElementById("g-w").value)   || 0,
+    l:   parseInt(document.getElementById("g-l").value)   || 0,
+    otl: parseInt(document.getElementById("g-otl").value) || 0,
+    ga:  parseInt(document.getElementById("g-ga").value)  || 0,
+    sa:  parseInt(document.getElementById("g-sa").value)  || 0,
+    so:  parseInt(document.getElementById("g-so").value)  || 0,
+    min: parseInt(document.getElementById("g-min").value) || 60,
+  };
+ 
+  const ex = DB.goalies[liga].find(x => x.name === nombre && x.team === equipo);
+  if (ex) {
+    ex.pj++; ex.w += g.w; ex.l += g.l; ex.otl += g.otl;
+    ex.ga += g.ga; ex.sa += g.sa; ex.so += g.so; ex.min += g.min;
+  } else {
+    DB.goalies[liga].push(g);
+  }
+ 
+  if (curLeague === liga) renderGoalies();
+  toast("toast-goalie");
+}
+ 
+ 
+// ============================================================
+// ADMIN — GUARDAR EQUIPO
+// ============================================================
+ 
+function saveTeam() {
+  const liga   = document.getElementById("eq-liga").value;
+  const nombre = document.getElementById("eq-nombre").value;
+  if (!nombre) return;
+ 
+  const color = document.getElementById("eq-color").value;
+  const seed  = parseInt(document.getElementById("eq-seed").value) || 1;
+ 
+  if (!DB.teams[liga].find(t => t.name === nombre)) {
+    DB.teams[liga].push({ name: nombre, color, seed });
+    if (!DB.standings[liga].find(s => s.name === nombre)) {
+      DB.standings[liga].push({ name: nombre, pj: 0, g: 0, e: 0, p: 0, gf: 0, gc: 0 });
+    }
+  }
+ 
+  document.getElementById("eq-nombre").value = "";
+  renderTeamsList();
+  toast("toast-team");
+}
+ 
+ 
+// ============================================================
+// ADMIN — GUARDAR PLAYOFF
+// ============================================================
+ 
+function savePlayoff() {
+  const liga  = document.getElementById("po-liga").value;
+  const ronda = document.getElementById("po-ronda").value;
+  const t1    = document.getElementById("po-t1").value;
+  const t2    = document.getElementById("po-t2").value;
+  const g1    = parseInt(document.getElementById("po-g1").value) || 0;
+  const g2    = parseInt(document.getElementById("po-g2").value) || 0;
+ 
+  if (!DB.playoffs[liga][ronda]) DB.playoffs[liga][ronda] = [];
+  DB.playoffs[liga][ronda].push({ t1, t1s: g1, t2, t2s: g2 });
+ 
+  if (curPlayoff === liga) renderBracket();
+  toast("toast-playoff");
+}
+ 
+ 
+// ============================================================
+// ADMIN — GALERÍA Y SPONSORS
+// ============================================================
+ 
+function savePhoto() {
+  const url  = document.getElementById("img-url").value;
+  const desc = document.getElementById("img-desc").value || "Foto";
+  DB.photos.push({ url, desc, filled: !!url });
+  document.getElementById("img-url").value  = "";
+  document.getElementById("img-desc").value = "";
+  renderGallery();
+  toast("toast-photo");
+}
+ 
+function saveSponsor() {
+  const nombre = document.getElementById("sp-nombre").value;
+  if (!nombre) return;
+  DB.sponsors.push({
+    name: nombre,
+    tipo: document.getElementById("sp-tipo").value,
+    icon: document.getElementById("sp-icon").value || "⭐",
+  });
+  document.getElementById("sp-nombre").value = "";
+  renderSponsors();
+  toast("toast-sponsor");
+}
+ 
+ 
+// ============================================================
+// ADMIN — POPULATE SELECTS
+// ============================================================
+ 
+function populateSel(ligaId, selId) {
+  const liga = document.getElementById(ligaId).value;
+  const sel  = document.getElementById(selId);
+  sel.innerHTML = DB.teams[liga].map(t => `<option value="${t.name}">${t.name}</option>`).join("");
+}
+ 
+document.getElementById("r-liga").addEventListener("change", () => {
+  populateSel("r-liga", "r-local");
+  populateSel("r-liga", "r-visita");
+});
+document.getElementById("j-liga").addEventListener("change", () => populateSel("j-liga", "j-equipo"));
+document.getElementById("g-liga").addEventListener("change", () => populateSel("g-liga", "g-equipo"));
+document.getElementById("po-liga").addEventListener("change", () => {
+  populateSel("po-liga", "po-t1");
+  populateSel("po-liga", "po-t2");
+});
+ 
+ 
+// ============================================================
+// ADMIN — LOGIN / LOGOUT / NAVEGACIÓN
+// ============================================================
+ 
+function openAdmin()  { document.getElementById("admin-overlay").classList.add("open"); }
+function closeAdmin() { document.getElementById("admin-overlay").classList.remove("open"); }
+ 
+function doLogin() {
+  const user = document.getElementById("l-user").value;
+  const pass = document.getElementById("l-pass").value;
+  const err  = document.getElementById("login-err");
+ 
+  if (!user) { err.style.display = "block"; err.textContent = "Seleccioná un usuario."; return; }
+  if (pass !== "1234") { err.style.display = "block"; err.textContent = "Contraseña incorrecta."; return; }
+ 
+  err.style.display = "none";
+ 
+  const labels = { admin: "Admin general", beer: "Beer League", wbeer: "Women's BL", milk: "MilkShake", stars: "All-Stars" };
+  document.getElementById("adm-uname").textContent = labels[user];
+  document.getElementById("adm-role").textContent  = user === "admin" ? "Admin" : "Encargado";
+  document.getElementById("adm-login-screen").style.display = "none";
+  document.getElementById("adm-panel-inner").style.display  = "flex";
+ 
+  populateSel("r-liga", "r-local"); populateSel("r-liga", "r-visita");
+  populateSel("j-liga", "j-equipo");
+  populateSel("g-liga", "g-equipo");
+  populateSel("po-liga", "po-t1"); populateSel("po-liga", "po-t2");
+  renderTeamsList();
+}
+ 
+function doLogout() {
+  document.getElementById("adm-login-screen").style.display = "block";
+  document.getElementById("adm-panel-inner").style.display  = "none";
+  document.getElementById("l-pass").value = "";
+  document.getElementById("l-user").value = "";
+}
+ 
+function admPage(pageId, el) {
+  document.querySelectorAll(".ap").forEach(p => p.classList.remove("active"));
+  document.getElementById(pageId).classList.add("active");
+  document.querySelectorAll(".anav").forEach(n => n.classList.remove("active"));
+  el.classList.add("active");
+  if (pageId === "ap-equipos") renderTeamsList();
+}
+ 
+ 
+// ============================================================
+// CARGA ASÍNCRONA — EQUIPOS Y JUGADORES
+// ============================================================
+ 
+async function loadTeams() {
+  try {
+    const response = await fetch("data/teams.json");
+    const teams    = await response.json();
+    const container = document.getElementById("teams-container");
+    container.innerHTML = "";
+ 
+    teams.forEach(team => {
+      container.innerHTML += `
+        <div class="team-card" onclick="showTeamPlayers(${team.id})">
+          <img src="${team.logo}" class="team-logo" alt="${team.name}">
+          <h3>${team.name}</h3>
+        </div>`;
+    });
+  } catch (error) {
+    console.error("Error cargando equipos:", error);
+  }
+}
+ 
+async function showTeamPlayers(teamId) {
+  try {
+    const response  = await fetch("data/players.json");
+    const players   = await response.json();
+    const roster    = players.filter(p => p.teamId === teamId);
+    const container = document.getElementById("team-roster");
+ 
+    container.innerHTML = `
+      <h2>Jugadores</h2>
+      ${roster.map(player => `
+        <div class="player-row">
+          <img src="${player.photo}" class="player-photo" alt="${player.name}">
+          <div class="player-info">
+            <strong>#${player.number || "-"} ${player.name}</strong>
+            <small>PJ: ${player.gamesPlayed || 0} | G: ${player.goals || 0} | A: ${player.assists || 0}</small>
+          </div>
+        </div>
+      `).join("")}`;
+  } catch (error) {
+    console.error("Error jugadores:", error);
+  }
+}
+ 
+ 
+// ============================================================
+// CARGA ASÍNCRONA — FIXTURE
+// ============================================================
+ 
+async function loadFixture() {
+  try {
+    const response  = await fetch("data/fixture.json");
+    const matches   = JSON.parse(localStorage.getItem("fixture")) || await response.json();
+    const container = document.getElementById("fixture-list");
+    container.innerHTML = "";
+ 
+    matches.forEach(match => {
+      container.innerHTML += `
+        <div class="fixture-card">
+          <div class="fixture-header">
+            <span>📅 ${match.date}</span>
+            <span>🕘 ${match.time}</span>
+            <span>🥅 ${match.rink}</span>
+          </div>
+          <div class="fixture-status">${match.status || "PROXIMO"}</div>
+          <div class="fixture-body">
+            <div class="fixture-team">
+              <img src="assets/images/logos/${match.homeLogo}" class="fixture-logo">
+              <div class="fixture-name">${match.home}</div>
+              <div class="fixture-score">${match.homeGoals ?? "-"}</div>
+            </div>
+            <div class="fixture-vs">VS</div>
+            <div class="fixture-team">
+              <img src="assets/images/logos/${match.awayLogo}" class="fixture-logo">
+              <div class="fixture-name">${match.away}</div>
+              <div class="fixture-score">${match.awayGoals ?? "-"}</div>
+            </div>
+          </div>
+        </div>`;
+    });
+  } catch (error) {
+    console.error("Error fixture:", error);
+  }
+}
+ 
+ 
+// ============================================================
+// ADMIN — FIXTURE (edición)
+// ============================================================
+ 
+async function loadFixtureAdmin() {
+  const response = await fetch("data/fixture.json");
+ 
+  fixtureData = JSON.parse(localStorage.getItem("fixture")) || await response.json();
+ 
+  const select = document.getElementById("fixture-match");
+  select.innerHTML = "<option>Seleccionar partido</option>";
+ 
+  fixtureData.forEach((m, i) => {
+    select.innerHTML += `<option value="${i}">${m.date} | ${m.home} vs ${m.away}</option>`;
+  });
+}
+ 
+document.getElementById("fixture-match").addEventListener("change", function () {
+  const match = fixtureData[this.value];
+  if (!match) return;
+  document.getElementById("fixture-date").value   = match.date;
+  document.getElementById("fixture-time").value   = match.time;
+  document.getElementById("fixture-rink").value   = match.rink;
+  document.getElementById("fixture-status").value = match.status || "PROXIMO";
+});
+ 
+ 
+// ============================================================
+// INTERSECTION OBSERVER — FADE IN
+// ============================================================
+ 
+const observer = new IntersectionObserver(
+  entries => {
+    entries.forEach((e, i) => {
+      if (e.isIntersecting) setTimeout(() => e.target.classList.add("visible"), i * 70);
+    });
+  },
+  { threshold: 0.1 }
+);
+document.querySelectorAll(".fade-in").forEach(el => observer.observe(el));
+ 
+ 
+// ============================================================
+// INIT
+// ============================================================
+ 
+function renderAll() {
+  renderStandings();
+  renderTopScorers();
+  renderPlayers();
+  renderGoalies();
+  renderFixture();
+}
+ 
+loadTeams();
+loadFixture();
+loadFixtureAdmin();
+renderAll();
+renderBracket();
+renderGallery();
+renderSponsors();
+
+function saveFixtureEdit(){
+
+const index =
+document.getElementById(
+"fixture-match"
+).value;
+
+
+if(index===""){
+
+alert(
+"Selecciona un partido"
+);
+
+return;
+
+}
+
+
+
+fixtureData[index].date =
+document.getElementById(
+"fixture-date"
+).value;
+
+
+
+fixtureData[index].time =
+document.getElementById(
+"fixture-time"
+).value;
+
+
+
+fixtureData[index].rink =
+document.getElementById(
+"fixture-rink"
+).value;
+
+
+
+fixtureData[index].status =
+document.getElementById(
+"fixture-status"
+).value;
+
+
+
+localStorage.setItem(
+
+"fixture",
+
+JSON.stringify(
+fixtureData
+)
+
+);
+
+/* revargar datos visibles */
+
+loadFixture();
+
+loadFixtureAdmin();
+
+
+alert(
+"Fixture actualizado"
+);
+
+alert(
+"Fixture actualizado"
+
+);
+
+}

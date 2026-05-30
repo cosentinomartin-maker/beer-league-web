@@ -1,0 +1,71 @@
+[
+  {
+    "id": 1,
+    "name": "Almirante Beerizar",
+    "shortName": "AB",
+    "logo": "assets/images/logos/almirante_beerizar.png",
+    "teamPhoto": "",
+    "primaryColor": "#1E3A8A",
+    "secondaryColor": "#FFFFFF"
+  },
+
+  {
+    "id": 2,
+    "name": "Beerros Azulvestrados",
+    "shortName": "BA",
+    "logo": "assets/images/logos/beerros_azulvestrados.png",
+    "teamPhoto": "",
+    "primaryColor": "#2563EB",
+    "secondaryColor": "#FFFFFF"
+  },
+
+  {
+    "id": 3,
+    "name": "Blancaespuma",
+    "shortName": "BLE",
+    "logo": "assets/images/logos/blancaespuma.png",
+    "teamPhoto": "",
+    "primaryColor": "#F5F5F5",
+    "secondaryColor": "#000000"
+  },
+
+  {
+    "id": 4,
+    "name": "Castores",
+    "shortName": "CAS",
+    "logo": "assets/images/logos/castores.png",
+    "teamPhoto": "",
+    "primaryColor": "#8B4513",
+    "secondaryColor": "#FFFFFF"
+  },
+
+  {
+    "id": 5,
+    "name": "Frozen Sucucho",
+    "shortName": "FS",
+    "logo": "assets/images/logos/frozen_sucucho.png",
+    "teamPhoto": "",
+    "primaryColor": "#0EA5E9",
+    "secondaryColor": "#FFFFFF"
+  },
+
+  {
+    "id": 6,
+    "name": "Green Seven",
+    "shortName": "GS",
+    "logo": "assets/images/logos/green_seven.png",
+    "teamPhoto": "",
+    "primaryColor": "#16A34A",
+    "secondaryColor": "#FFFFFF"
+  },
+
+  {
+    "id": 7,
+    "name": "Hantachoppers",
+    "shortName": "HC",
+    "logo": "assets/images/logos/hantachoppers.png",
+    "teamPhoto": "",
+    "primaryColor": "#DC2626",
+    "secondaryColor": "#FFFFFF"
+  }
+]
